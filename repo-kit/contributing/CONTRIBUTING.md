@@ -24,7 +24,8 @@ Contents: [Issues](#issues) · [Bug, feature or task?](#bug-feature-or-task) · 
   For a feature or a task, say what to do: `task: update the CI to the new toolchain`.
 - **Be reproducible.** Versions, commands, measurements and logs are worth more than long
   descriptions.
-- Security problems are **not** reported in public issues: contact the maintainer privately.
+- Security problems are **not** reported in public issues: contact the maintainer privately
+  (the email on the GitHub profile).
 
 ## Bug, feature or task?
 
