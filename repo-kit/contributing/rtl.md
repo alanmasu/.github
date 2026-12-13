@@ -1,6 +1,8 @@
 ## RTL (FPGA and chip design)
 
-- Simulation and lint must pass; add or update a testbench for every behavioral change.
+- Simulation must pass; add or update a testbench for every behavioral change. If the
+  repository has a lint configured (Verilator `--lint-only`, Vivado methodology checks ...),
+  it must be clean too.
 - Timing must be met for the documented target and clock; report WNS and utilization in the pull
   request.
 - Do not commit tool output directories (`.Xil/`, `*.runs/`, `*.cache/`, `build/`, `runs/`);
