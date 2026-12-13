@@ -1,4 +1,5 @@
 # Groups the automatically generated release notes by pull request label.
+# Remove the categories whose labels the repository does not have.
 changelog:
   exclude:
     labels: [duplicate, invalid, wontfix]

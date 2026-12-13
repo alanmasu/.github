@@ -10,7 +10,7 @@
    | `branching-gitflow.md` | use `main` + `develop` (and the on-develop action) |
    | `branching-simple.md` | work on `main` through pull requests only |
    | `software.md` | contain applications, libraries, tools or scripts |
-   | `firmware.md` | contain firmware for microcontrollers |
+   | `firmware.md` | contain firmware (bare-metal or RTOS) |
    | `hardware-kicad.md` | contain KiCad projects |
    | `rtl.md` | contain FPGA or chip designs |
 
@@ -19,4 +19,5 @@
    ```
 
 3. Adjust the result by hand: remove rows that do not apply (e.g. label tiers the repository does
-   not use) and add anything specific to the repository.
+   not use) and add anything specific to the repository. Under the Contents line,
+   uncomment the lines of the appended modules and delete the others.

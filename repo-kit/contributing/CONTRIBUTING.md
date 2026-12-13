@@ -5,6 +5,12 @@ the sections after them are specific to this repository.
 
 Contents: [Issues](#issues) · [Bug, feature or task?](#bug-feature-or-task) · [Labels](#labels) ·
 [Commits](#commits) · [Pull requests](#pull-requests) · [Versions](#versions)
+<!-- Uncomment the lines of the appended modules below, then delete this line and the other comments. -->
+<!-- · [Branches](#branches) -->
+<!-- · [Software](#software) -->
+<!-- · [Firmware](#firmware) -->
+<!-- · [Hardware (KiCad)](#hardware-kicad) -->
+<!-- · [RTL](#rtl-fpga-and-chip-design) -->
 
 ---
 
@@ -13,11 +19,13 @@ Contents: [Issues](#issues) · [Bug, feature or task?](#bug-feature-or-task) · 
 - **Search first.** Comment on an existing issue instead of opening a duplicate.
 - **One problem per issue.** Two bugs are two issues, even if they were found together.
 - **Use a template** when one fits (blank issues are allowed) and delete the sections that do not apply.
-- **Title**: keep the prefix the template puts in (`bug(fw): `, `feat: `, `task: ` ...) and
-  describe the problem, not the solution: `bug(hw): U3 footprint pins 4 and 5 swapped`.
+- **Title**: keep the prefix the template puts in (`bug(fw): `, `feat: `, `task: ` ...).
+  For a bug, describe the problem, not the solution: `bug(hw): U3 footprint pins 4 and 5 swapped`.
+  For a feature or a task, say what to do: `task: update the CI to the new toolchain`.
 - **Be reproducible.** Versions, commands, measurements and logs are worth more than long
   descriptions.
-- Security problems are **not** reported in public issues: contact the maintainer privately.
+- Security problems are **not** reported in public issues: contact the maintainer privately
+  (the email on the GitHub profile).
 
 ## Bug, feature or task?
 
@@ -38,7 +46,7 @@ missing here.
 
 | Tier | Labels | Used for |
 |---|---|---|
-| base | `bug`, `enhancement`, `task`, `documentation`, `testing`, `question`, `duplicate`, `invalid`, `wontfix`, `on develop` | Kind of issue, resolution, and `on develop` = fix merged into `develop`, waiting for release (set automatically) |
+| base | `bug`, `enhancement`, `task`, `documentation`, `testing`, `question`, `duplicate`, `invalid`, `wontfix`, `on develop` | Kind of issue, resolution, and `on develop` = closing commit is on `develop`, the issue closes when `develop` is merged into `main` |
 | area | `area: sw`, `area: fw`, `area: hw`, `area: rtl` | Which part of the project is involved, in repositories that mix several |
 | hw | `hw: next rev` | Changes for the next board version |
 | advanced | `needs triage`, `breaking change`, `dependencies`, `do not close` | Triage, breaking changes, Dependabot, and `do not close` = referenced by a fix but not actually solved |

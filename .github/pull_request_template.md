@@ -50,5 +50,5 @@ Fixes #
 **RTL**
 
 - [ ] Simulation and testbenches pass
-- [ ] Lint is clean
+- [ ] Lint is clean (if configured)
 - [ ] Timing is met (WNS >= 0) and utilization is reported below
