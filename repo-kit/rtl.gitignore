@@ -1,4 +1,5 @@
 # RTL / FPGA / ASIC - append to the repository .gitignore
+# A starting point: adapt it to the repository (remove rules it already has, or that hide folders it commits).
 build/
 sim_build/
 obj_dir/
