@@ -13,3 +13,5 @@
   - `v1.2.0 -> v2.0.0`: a port is removed or renamed, a register moves, latency changes.
   - `v1.2.0 -> v1.3.0`: a new optional port or parameter with a default, a new register.
   - `v1.2.0 -> v1.2.1`: a bug fix, or better timing or area with identical behavior.
+- If the tool imposes a two-number IP version (Vivado `M.m`), use it: MAJOR and MINOR keep the
+  meaning above, and the tool's core revision takes the place of PATCH.
