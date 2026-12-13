@@ -36,4 +36,5 @@ Internal work that does not change behavior is a Task.
 
 ## Possible issues
 
-<!-- Risks, dependencies, open questions. -->
+<!-- Risks and open questions. For other issues use the "Relationships" panel
+(Blocked by / Blocking), not this section. -->
