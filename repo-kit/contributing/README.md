@@ -10,7 +10,7 @@
    | `branching-gitflow.md` | use `main` + `develop` (and the on-develop action) |
    | `branching-simple.md` | work on `main` through pull requests only |
    | `software.md` | contain applications, libraries, tools or scripts |
-   | `firmware.md` | contain firmware for microcontrollers |
+   | `firmware.md` | contain firmware (bare-metal or RTOS) |
    | `hardware-kicad.md` | contain KiCad projects |
    | `rtl.md` | contain FPGA or chip designs |
 

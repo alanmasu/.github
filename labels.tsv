@@ -10,7 +10,7 @@ base	invalid	e4e669	Not a valid issue
 base	wontfix	ffffff	Will not be worked on
 base	on develop	8521fc	Fix merged into develop, waiting for release
 area	area: sw	006b75	Software: applications, libraries, tools, scripts
-area	area: fw	006b75	Firmware running on a microcontroller
+area	area: fw	006b75	Firmware: bare-metal or RTOS code on a microcontroller, processor or soft core
 area	area: hw	006b75	Hardware: schematic, PCB, BOM, assembly (KiCad)
 area	area: rtl	006b75	RTL: FPGA and chip design
 hw	hw: next rev	e99695	Goes into the next board version

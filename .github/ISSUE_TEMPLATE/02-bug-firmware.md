@@ -1,6 +1,6 @@
 ---
 name: Bug report - Firmware
-about: Something does not work as expected in firmware running on a microcontroller.
+about: Something does not work as expected in firmware (bare-metal or RTOS) running on a microcontroller, processor or soft core.
 title: "bug(fw): "
 labels: ["bug", "area: fw", "needs triage"]
 assignees: []
@@ -30,7 +30,7 @@ use the "Bug report - HW/FW integration" template instead.
 
 - Board / project:
 - Hardware version: <!-- e.g. v1.1.0 -->
-- MCU: <!-- e.g. STM32H723ZG, ESP32-S3, RP2040 -->
+- MCU / processor: <!-- e.g. STM32H723ZG, Zynq-7000 Cortex-A9, RISC-V soft core -->
 - Firmware version / commit: <!-- e.g. v0.4.1 or a1b2c3d -->
 - Build configuration: <!-- e.g. debug / release, PlatformIO env, CMake preset -->
 - Toolchain: <!-- e.g. arm-none-eabi-gcc 14.2, ESP-IDF 5.4 -->
