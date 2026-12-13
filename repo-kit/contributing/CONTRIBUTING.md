@@ -5,6 +5,12 @@ the sections after them are specific to this repository.
 
 Contents: [Issues](#issues) · [Bug, feature or task?](#bug-feature-or-task) · [Labels](#labels) ·
 [Commits](#commits) · [Pull requests](#pull-requests) · [Versions](#versions)
+<!-- Uncomment the lines of the appended modules below, then delete this line and the other comments. -->
+<!-- · [Branches](#branches) -->
+<!-- · [Software](#software) -->
+<!-- · [Firmware](#firmware) -->
+<!-- · [Hardware (KiCad)](#hardware-kicad) -->
+<!-- · [RTL](#rtl-fpga-and-chip-design) -->
 
 ---
 

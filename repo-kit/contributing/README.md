@@ -19,4 +19,5 @@
    ```
 
 3. Adjust the result by hand: remove rows that do not apply (e.g. label tiers the repository does
-   not use) and add anything specific to the repository.
+   not use) and add anything specific to the repository. Under the Contents line,
+   uncomment the lines of the appended modules and delete the others.
